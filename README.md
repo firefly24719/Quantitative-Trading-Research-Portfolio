@@ -20,7 +20,7 @@ I studied when a model adds value to an existing forecast across 15 anonymous as
 
 | Read | What it covers |
 |---|---|
-| [Strategy report in Chinese](docs/strategy_report.zh-CN.md) · [English PDF brief](docs/strategy_portfolio_reading.pdf) | Full report adapted from the final package and a short companion for interview review |
+| [Strategy report in Chinese](docs/strategy_report.zh-CN.md) · [English PDF brief](docs/strategy_portfolio_reading.pdf) · [中文 PDF 阅读版](docs/strategy_portfolio_reading.zh-CN.pdf) | Full report adapted from the final package and a short companion for interview review |
 | [Research progression](docs/research_progression.md) | Tree and linear baselines, model extensions, selection decisions, and the final freeze |
 | [Scoring and validation](docs/01_project_and_method.md) · [Final strategy](docs/04_final_strategy.md) | Weighted zero-mean R², purged time splits, final component configuration, and prediction agreement |
 | [Evidence index](docs/06_evidence_and_scope.md) · [Figure data](assets/chart_data.json) | Provenance and comparison scope for reported results |
