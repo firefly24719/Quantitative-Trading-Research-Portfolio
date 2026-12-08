@@ -1,0 +1,50 @@
+{
+  "provenance": {
+    "primary_report": "ustc059_final.zip/report/量化市场预测策略报告.md (submitted package, 2026-10-16 archive timestamp)",
+    "secondary_review_report": "defense_reconstruction_20261001/captain_review_merged_v1_5_20261010/report/策略报告说明.md (2026-10-12 merged review)",
+    "archive_ledger": "2026三校xdj-research-archive/evidence/research_master_ledger.csv",
+    "note": "Values are transcribed from stored reports and receipts. They are not recomputed from the excluded competition corpus."
+  },
+  "fusion_common_matrix": {
+    "labels": ["Older LightGBM", "Per-asset Ridge", "Pooled WLS", "Fusion-layer 5-block CF"],
+    "values": [0.0014225343, 0.0015888748, 0.0018724780, 0.0018408356],
+    "source": "Merged strategy report section 3.1; common matrix 400000..888479, 7,231,189 rows; tail examined during research."
+  },
+  "public_submission": {
+    "labels": ["Earlier LightGBM", "LGBM + Ridge"],
+    "values": [0.0026610412, 0.0033296858],
+    "source": "Merged strategy report section 3.1 and submission history; complete submitted packages."
+  },
+  "p2_early": {
+    "labels": ["Base", "Base + reweighting", "Base + reweighting + residual"],
+    "values": [0.00174768, 0.00181710, 0.00185981],
+"source": "Submitted report section 3.2 and the July 18 fusion and residual review. On the older-model outer comparison, 0.00181710 is the base plus the recorded reweighting increment."
+  },
+  "p2_later": {
+    "labels": ["Later frozen base", "Later frozen P2"],
+    "values": [0.0019094600, 0.0019414362],
+"source": "Private research ledger P2_FIXED_ZERO_INTERCEPT_FREEZE and July 27 research roadmap entry. Distinct recipe and outer comparison."
+  },
+  "candidate_slot_deltas": {
+    "labels": ["491-column factors", "24 formula factors", "Recent 300k Ridge", "Low-rank correction", "Cross-fit residual"],
+    "early": [-0.0000391663, 0.0000153203, -0.0003076081, 0.0002207092, 0.0001938589],
+    "later": [-0.0001559383, -0.0001614383, null, -0.0001778349, -0.0905731125],
+"source": "Submitted report section 4.4. First four rows are changes to the same historical blend. The initial cross-fit residual number comes from an internal three-fold check."
+  },
+  "private_board": {
+    "dates": ["Sep 14", "Sep 16", "Sep 17", "Sep 18", "Sep 21", "Sep 22", "Sep 23", "Sep 24", "Sep 25", "Sep 28", "Sep 29", "Sep 30", "Oct 1"],
+    "rank": [7, 3, 3, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3],
+    "score": [0.00368141, 0.00357475, 0.00356876, 0.00343463, 0.00345409, 0.00336164, 0.00330115, 0.00334776, 0.00335923, 0.00337374, 0.00346413, 0.00355496, 0.00355465],
+"source": "Submitted report section 5.1. September 14 follows upstream data repair. The twelve later values are cumulative snapshots. October 1 was supplied by a team member."
+  },
+  "timeline": [
+    ["2026-07-18", "LGBM/Ridge public submission", "0.00266104 to 0.00332969; established complementarity question"],
+    ["2026-07-25", "Common prediction matrix", "WLS calibration and time-block comparison"],
+    ["2026-08-05", "V00-468 contract", "Top48 history source list frozen"],
+    ["2026-08-22", "Early TabM scale check", "0.2 / 0.4 / 0.6 public-board comparison"],
+    ["2026-08-28", "Round selection", "Purged folds led to 363 frozen LGBM rounds"],
+    ["2026-08-31", "Final component identity", "Three-model formula fixed; four-seed TabM checkpoint selected"],
+    ["2026-09-14–10-01", "Private-board observation", "Recorded cumulative rank and score snapshots"],
+    ["2026-10", "Sequential replay audit", "Runtime and frozen/refit prediction checks"]
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="430" viewBox="0 0 1180 430">
+<style>.box{fill:#f5f7fb;stroke:#355c9a;stroke-width:2}.title{font:700 22px Arial;fill:#183b67}.body{font:16px Arial;fill:#243447}.small{font:13px Arial;fill:#506070}.arrow{stroke:#ee6666;stroke-width:3;marker-end:url(#m)}</style>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#ee6666"/></marker></defs>
+<rect x="30" y="145" width="190" height="110" rx="12" class="box"/><text x="125" y="178" text-anchor="middle" class="title">One time step</text><text x="125" y="207" text-anchor="middle" class="body">raw323 + asset_id</text><text x="125" y="232" text-anchor="middle" class="small">ordered cross-section</text>
+<line x1="220" y1="200" x2="285" y2="85" class="arrow"/><line x1="220" y1="200" x2="285" y2="215" class="arrow"/><line x1="220" y1="200" x2="285" y2="345" class="arrow"/>
+<rect x="285" y="35" width="250" height="100" rx="12" class="box"/><text x="410" y="68" text-anchor="middle" class="title">V00-468 LightGBM</text><text x="410" y="98" text-anchor="middle" class="body">48 sources × 3 history views</text><text x="410" y="120" text-anchor="middle" class="small">three seeds, 363 rounds</text>
+<rect x="285" y="165" width="250" height="100" rx="12" class="box"/><text x="410" y="198" text-anchor="middle" class="title">Per-asset Ridge</text><text x="410" y="228" text-anchor="middle" class="body">raw323, α = 10⁷</text><text x="410" y="250" text-anchor="middle" class="small">asset-specific scaling</text>
+<rect x="285" y="295" width="250" height="100" rx="12" class="box"/><text x="410" y="328" text-anchor="middle" class="title">TabM</text><text x="410" y="358" text-anchor="middle" class="body">325 numeric + embedding</text><text x="410" y="380" text-anchor="middle" class="small">four seeds, best checkpoints</text>
+<line x1="535" y1="85" x2="625" y2="200" class="arrow"/><line x1="535" y1="215" x2="625" y2="215" class="arrow"/><line x1="535" y1="345" x2="625" y2="230" class="arrow"/>
+<rect x="625" y="145" width="245" height="110" rx="12" class="box"/><text x="747" y="178" text-anchor="middle" class="title">Fixed ensemble</text><text x="747" y="210" text-anchor="middle" class="body">0.459686L + 0.659220R</text><text x="747" y="234" text-anchor="middle" class="body">+ 0.2T</text>
+<line x1="870" y1="200" x2="940" y2="200" class="arrow"/>
+<rect x="940" y="145" width="210" height="110" rx="12" class="box"/><text x="1045" y="178" text-anchor="middle" class="title">Output</text><text x="1045" y="210" text-anchor="middle" class="body">one prediction per row</text><text x="1045" y="234" text-anchor="middle" class="small">finite, ordered outputs</text>
+<text x="590" y="420" text-anchor="middle" class="small">Model.predict() processes one time step per call and retains asset history across calls.</text>
+</svg>
